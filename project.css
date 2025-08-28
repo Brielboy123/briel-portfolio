@@ -1,0 +1,79 @@
+   body { 
+      font-family: Arial, sans-serif; 
+      background:#0f172a; 
+      color:#f8fafc; 
+      margin:0; padding:2rem; 
+    }
+
+    h1 { 
+      color:#38bdf8; 
+      text-align:center; 
+    }
+
+    .projects-container {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap:1.5rem;
+      margin-top:2rem;
+    }
+
+    .project-card {
+      background:#1e293b; 
+      padding:1rem; 
+      border-radius:10px;
+      box-shadow:0 4px 8px rgba(0,0,0,0.3); 
+      text-align:center;
+      transition:transform 0.2s;
+    }
+
+    .project-card:hover { 
+      transform:scale(1.05); 
+    }
+
+
+    .project-card img {
+      width:100%; 
+      height:250px; 
+      object-fit:cover; 
+      border-radius:8px;
+      margin-bottom:1rem;
+    }
+
+    .project-card h3 { 
+      color:#2c8c8f;
+       margin-bottom:0.5rem; 
+    }
+
+    .project-card p { 
+      font-size:0.9rem; 
+      color:#cbd5e1; 
+      margin-bottom:1rem; 
+    }
+
+    .project-card a {
+      display:inline-block; 
+      padding:0.5rem 1rem; 
+      background:#38bdf8; 
+      color:#0f172a;
+      border-radius:6px; 
+      text-decoration:none; 
+      font-weight:bold;
+    }
+
+
+    .project-card a:hover { 
+      background:#facc15;
+    }
+
+    .back {
+      display:inline-block; margin-top:2rem; 
+      padding:0.6rem 1.2rem;
+      background:#38bdf8; 
+      color:#0f172a; 
+      border-radius:6px;
+      text-decoration:none;
+    }
+
+    .back:hover { 
+      background:#facc15; 
+    }
